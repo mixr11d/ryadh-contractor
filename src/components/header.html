@@ -1,0 +1,133 @@
+<header class="site-header" id="siteHeader">
+  <!-- الشريط العلوي السريع -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <p class="top-bar__info">
+        <span class="top-bar__badge">{{FREE_INSPECTION_TEXT}}</span>
+        <span class="top-bar__areas">تغطية شاملة لأحياء {{FOCUS_AREA}} وكافة أحياء {{CITY}}</span>
+      </p>
+      <div class="top-bar__actions">
+        <a href="tel:{{PHONE}}" class="top-bar__link" aria-label="اتصال مباشر {{PHONE}}">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/>
+          </svg>
+          <span dir="ltr">{{PHONE}}</span>
+        </a>
+        <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}" target="_blank" rel="noopener noreferrer" class="top-bar__link top-bar__link--wa">
+          واتساب مباشر
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- شريط التنقل الرئيسي -->
+  <div class="main-nav-wrap">
+    <div class="container main-nav__inner">
+      <a href="/" class="brand-logo" aria-label="{{BUSINESS_NAME}} - الصفحة الرئيسية">
+        <img src="/images/{{LOGO_URL}}" alt="شعار {{BUSINESS_NAME}}" width="52" height="52" class="brand-logo__img" />
+        <span class="brand-logo__text">
+          <strong class="brand-logo__title">{{SHORT_NAME}}</strong>
+          <small class="brand-logo__sub">دهانات • ديكورات • ترميم</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="القائمة الرئيسية">
+        <ul class="nav-list">
+          <li><a href="/" class="nav-link">الرئيسية</a></li>
+
+          <li class="nav-item--has-sub">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              الدهانات والترميم
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+            <ul class="nav-submenu">
+              <li><a href="/interior-painting/" class="nav-link nav-sublink">الدهانات الداخلية</a></li>
+              <li><a href="/exterior-painting/" class="nav-link nav-sublink">بوية الواجهات الخارجية</a></li>
+              <li><a href="/doors-painting/" class="nav-link nav-sublink">رش وتجديد الأبواب</a></li>
+              <li><a href="/renovation-finishing/" class="nav-link nav-sublink">ترميم وتشطيب المباني</a></li>
+              <li><a href="/roof-insulation/" class="nav-link nav-sublink">عزل الأسطح المائي والحراري</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item--has-sub">
+            <button type="button" class="nav-link nav-dropdown-btn" aria-expanded="false">
+              الديكورات الحديثة
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+            <ul class="nav-submenu">
+              <li><a href="/wallpaper-installation/" class="nav-link nav-sublink">تركيب ورق الجدران واللنن</a></li>
+              <li><a href="/parquet-installation/" class="nav-link nav-sublink">تركيب الباركيه وSPC</a></li>
+              <li><a href="/gypsum-board/" class="nav-link nav-sublink">تركيب الجبس بورد</a></li>
+              <li><a href="/marble-alternative/" class="nav-link nav-sublink">تركيب بديل الرخام</a></li>
+              <li><a href="/wood-alternative/" class="nav-link nav-sublink">تركيب بديل الخشب</a></li>
+              <li><a href="/chipboard-decor/" class="nav-link nav-sublink">تركيب بديل الشيبورد</a></li>
+            </ul>
+          </li>
+
+          <li><a href="/about/" class="nav-link">من نحن</a></li>
+          <li><a href="/contact/" class="nav-link">اتصل بنا</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="tel:{{PHONE}}" class="btn btn--gold btn--sm header-call-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/>
+          </svg>
+          <span>اتصل الآن</span>
+        </a>
+        <button
+          type="button"
+          id="mobileMenuBtn"
+          class="mobile-menu-toggle"
+          aria-label="فتح القائمة"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+        >
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- قائمة الجوال الجانبية -->
+  <div class="mobile-nav-backdrop" id="mobileNavBackdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="قائمة الجوال" aria-hidden="true">
+    <div class="mobile-nav-drawer__header">
+      <span class="mobile-nav-drawer__title">{{SHORT_NAME}}</span>
+      <button type="button" id="mobileMenuClose" class="mobile-nav-close" aria-label="إغلاق القائمة">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-links" aria-label="روابط الجوال">
+      <a href="/" class="mobile-nav-link">الرئيسية</a>
+      <a href="/interior-painting/" class="mobile-nav-link">تنفيذ دهانات داخلية</a>
+      <a href="/exterior-painting/" class="mobile-nav-link">بوية واجهات خارجية</a>
+      <a href="/doors-painting/" class="mobile-nav-link">رش وتجديد أبواب خشب وحديد</a>
+      <a href="/renovation-finishing/" class="mobile-nav-link">ترميم وتشطيب شقق ومباني</a>
+      <a href="/wallpaper-installation/" class="mobile-nav-link">تركيب ورق جدران ولنن</a>
+      <a href="/parquet-installation/" class="mobile-nav-link">تركيب باركيه وSPC</a>
+      <a href="/roof-insulation/" class="mobile-nav-link">عزل أسطح مائي وحراري</a>
+      <a href="/gypsum-board/" class="mobile-nav-link">تركيب جبس بورد</a>
+      <a href="/marble-alternative/" class="mobile-nav-link">تركيب بديل رخام</a>
+      <a href="/wood-alternative/" class="mobile-nav-link">تركيب بديل خشب</a>
+      <a href="/chipboard-decor/" class="mobile-nav-link">تركيب بديل شيبورد</a>
+      <a href="/about/" class="mobile-nav-link">من نحن والضمان</a>
+      <a href="/contact/" class="mobile-nav-link">اتصل بنا - معاينة مجانية</a>
+    </nav>
+
+    <div class="mobile-nav-drawer__cta">
+      <a href="tel:{{PHONE}}" class="btn btn--gold btn--full">اتصال مباشر: <span dir="ltr">{{PHONE}}</span></a>
+      <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--full">طلب معاينة عبر الواتساب</a>
+    </div>
+  </aside>
+</header>
