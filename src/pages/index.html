@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{BUSINESS_NAME}} | دهانات وديكورات وترميم بالرياض</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{{CANONICAL_URL}}" />
+
+  <!-- أيقونة الموقع -->
+  <link rel="icon" type="image/webp" href="/images/{{LOGO_URL}}" />
+  <link rel="apple-touch-icon" href="/images/{{LOGO_URL}}" />
+
+  <!-- وسوم مشاركة الواتساب ومنصات التواصل (OG) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="{{BUSINESS_NAME}}" />
+  <meta property="og:title" content="{{BUSINESS_NAME}} | معاينة مجانية" />
+  <meta property="og:description" content="{{DESCRIPTION}}" />
+  <meta property="og:url" content="{{CANONICAL_URL}}" />
+  <meta property="og:image" content="{{OG_IMAGE_URL}}" />
+  <meta property="og:image:secure_url" content="{{OG_IMAGE_URL}}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{BUSINESS_NAME}}" />
+  <meta name="twitter:description" content="{{DESCRIPTION}}" />
+  <meta name="twitter:image" content="{{OG_IMAGE_URL}}" />
+
+  <!-- الخط العربي المعتمد -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- بيانات منظمة لتحسين الظهور المحلي في الرياض -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "{{BUSINESS_NAME}}",
+      "alternateName": "{{SHORT_NAME}}",
+      "description": "{{DESCRIPTION}}",
+      "url": "{{DOMAIN}}/",
+      "image": "{{OG_IMAGE_URL}}",
+      "logo": "{{DOMAIN}}/images/{{LOGO_URL}}",
+      "telephone": "+{{PHONE_INTL}}",
+      "areaServed": {
+        "@type": "City",
+        "name": "{{CITY}}"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "{{CITY}}",
+        "addressRegion": "{{CITY}}",
+        "addressCountry": "SA"
+      },
+      "priceRange": "$$"
+    }
+  </script>
+
+  <!-- {{GOOGLE_ADS_HEAD}} -->
+</head>
+<body>
+  <!-- {{HEADER}} -->
+
+  <main>
+    <!-- البانر الرئيسي (خلفية CSS بدون وسم img) + نموذج طلب المعاينة المجانية -->
+    <section class="hero-banner" aria-label="الترحيب وطلب المعاينة">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">{{FREE_INSPECTION_TEXT}} • {{FOCUS_AREA}} وكافة أحياء {{CITY}}</span>
+          <h1 class="hero-title">
+            {{BUSINESS_NAME}}
+            <span>تنفيذ احترافي وضمان معتمد</span>
+          </h1>
+          <p class="hero-desc">{{DESCRIPTION}}</p>
+
+          <div class="hero-highlights">
+            <span class="hero-highlight">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              معاينة مجانية في الموقع
+            </span>
+            <span class="hero-highlight">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              نظافة الموقع والمحافظة على الأثاث
+            </span>
+            <span class="hero-highlight">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+              دقة المواعيد وأسعار منافسة
+            </span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="tel:{{PHONE}}" class="btn btn--gold btn--lg">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/>
+              </svg>
+              اتصال مباشر: <span dir="ltr">{{PHONE}}</span>
+            </a>
+            <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+              تواصل واتساب فوري
+            </a>
+          </div>
+        </div>
+
+        <!-- نموذج طلب الخدمة السريع عبر الواتساب -->
+        <div class="hero-card" id="quickRequestForm">
+          <h2 class="hero-card__title">اطلب معاينة مجانية وتسعيرة فورية</h2>
+          <p class="hero-card__sub">املأ البيانات التالية ليتم تحويل طلبك مباشرة إلى واتساب فريقنا في الرياض:</p>
+
+          <form class="wa-form" data-whatsapp-form="true" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="home-name">الاسم الكامل</label>
+                <input type="text" id="home-name" name="name" class="form-control" placeholder="مثال: أبو عبدالله" required />
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="home-phone">رقم الجوال</label>
+                <input type="tel" id="home-phone" name="phone" class="form-control" dir="ltr" placeholder="05XXXXXXXX" required />
+                <span class="form-error"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="home-service">الخدمة المطلوبة</label>
+                <select id="home-service" name="service" class="form-control" required>
+                  <option value="">اختر الخدمة...</option>
+                  <option value="تنفيذ دهانات داخلية بأنواعها مع معجون وتأسيس">دهانات داخلية مع معجون وتأسيس</option>
+                  <option value="تنفيذ بوية واجهات خارجية بأنواعها بروفايل وعسيب ورشة أمريكية وجرانيت">بوية واجهات خارجية (بروفايل/عسيب/رشة)</option>
+                  <option value="رش وتجديد بوية أبواب خشب وحديد">رش وتجديد أبواب خشب وحديد</option>
+                  <option value="ترميم وتشطيب شقق ومباني وتسليم مفتاح فريق خبير">ترميم وتشطيب شقق ومباني</option>
+                  <option value="تركيب ورق جدران لفات ومناظر ولنن فندقي تركيب بدون فواصل">تركيب ورق جدران ولنن فندقي</option>
+                  <option value="تركيب باركيه خشبي وهرمي وضد الماء spc بسعر مناسب">تركيب باركيه خشبي وهرمي وSPC</option>
+                  <option value="تنفيذ عزل أسطح مائي وحراري مضمون">تنفيذ عزل أسطح مائي وحراري</option>
+                  <option value="تركيب جبس بورد سقف وجدران وقواطع بأي شكل">تركيب جبس بورد سقف وقواطع</option>
+                  <option value="تركيب ألواح بديل رخام">تركيب ألواح بديل رخام</option>
+                  <option value="تركيب ألواح بديل خشب">تركيب ألواح بديل خشب</option>
+                  <option value="تركيب بديل شيبورد شاشات ومجالس وغرف نوم">تركيب بديل شيبورد شاشات ومجالس</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="home-district">الحي في الرياض</label>
+                <input type="text" id="home-district" name="district" class="form-control" placeholder="مثال: حي الملقا / الياسمين / النرجس" />
+                <span class="form-error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="home-notes">تفاصيل إضافية (اختياري)</label>
+              <textarea id="home-notes" name="notes" rows="2" class="form-control" placeholder="مساحة المكان تقريباً أو نوع العمل المطلوب..."></textarea>
+            </div>
+
+            <div class="form-status" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn--whatsapp btn--lg btn--full">
+              إرسال الطلب عبر الواتساب الآن
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الخدمات المتكاملة (11 خدمة) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">خدماتنا المتخصصة في {{CITY}}</span>
+          <h2 class="section-title">جميع أعمال الدهانات والديكورات والترميم تحت سقف واحد</h2>
+          <p class="section-subtitle">فريق محترف وخبير لتنفيذ كافة التشطيبات الداخلية والخارجية للمجالس والمداخل والفلل والشقق بأعلى معايير الدقة والنظافة.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/interior-painting-6_result.webp" alt="تنفيذ دهانات داخلية بأنواعها مع معجون وتأسيس بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تنفيذ دهانات داخلية بأنواعها مع معجون وتأسيس</h3>
+              <p class="service-card__desc">تأسيس متكامل بالمعجون والصنفرة وتنفيذ أحدث الدهانات الداخلية السادة والديكورية بتغطية ناعمة وحماية كاملة للأثاث.</p>
+              <div class="service-card__actions">
+                <a href="/interior-painting/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%AF%D9%87%D8%A7%D9%86%D8%A7%D8%AA%20%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/exterior-painting (2)_result.webp" alt="تنفيذ بوية واجهات خارجية بروفايل وعسيب ورشة أمريكية بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تنفيذ بوية واجهات خارجية بأنواعها بروفايل وعسيب ورشة أمريكية وجرانيت</h3>
+              <p class="service-card__desc">دهانات خارجية مقاومة لأجواء الرياض والحرارة والغبار بأرقى نقشات البروفايل والعسيب والرشة الأمريكية والجرانيت.</p>
+              <div class="service-card__actions">
+                <a href="/exterior-painting/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%A8%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA%20%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/door-paint (1)_result.webp" alt="رش وتجديد بوية أبواب خشب وحديد بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">رش وتجديد بوية أبواب خشب وحديد</h3>
+              <p class="service-card__desc">تجديد ورش الأبواب الخشبية والحديدية بأحدث ألوان البوية النارية والفرن لتبدو كالجديدة تماماً مع تشطيب متقن.</p>
+              <div class="service-card__actions">
+                <a href="/doors-painting/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%B1%D8%B4%20%D9%88%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/renovation-finishing-6_result.webp" alt="ترميم وتشطيب شقق ومباني وتسليم مفتاح بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">ترميم وتشطيب شقق ومباني وتسليم مفتاح فريق خبير</h3>
+              <p class="service-card__desc">ترميم شامل للشقق والفلل والمباني ومعالجة التشققات والرطوبة وإعادة التشطيب الكامل وتسليم مفتاح بدقة والتزام.</p>
+              <div class="service-card__actions">
+                <a href="/renovation-finishing/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%AA%D8%B1%D9%85%D9%8A%D9%85%20%D9%88%D8%AA%D8%B4%D8%B7%D9%8A%D8%A8" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/wallpaper-6_result_result.webp" alt="تركيب ورق جدران لفات ومناظر ولنن فندقي بدون فواصل بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب ورق جدران لفات ومناظر ولنن فندقي تركيب بدون فواصل</h3>
+              <p class="service-card__desc">تركيب دقيق لورق الجدران واللنن الفندقي والمناظر الجدارية بتطابق تام بدون فواصل ظاهرة للمجالس وغرف النوم.</p>
+              <div class="service-card__actions">
+                <a href="/wallpaper-installation/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D9%88%D8%B1%D9%82%20%D8%AC%D8%AF%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/herringbone-parquet-7_result_result_result.webp" alt="تركيب باركيه خشبي وهرمي وضد الماء spc بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب باركيه خشبي وهرمي وضد الماء spc بسعر مناسب</h3>
+              <p class="service-card__desc">تركيب أرضيات الباركيه الخشبي والهرمي وSPC المقاوم للماء والرطوبة مع النعلات والإكسسوارات بأسعار مناسبة.</p>
+              <div class="service-card__actions">
+                <a href="/parquet-installation/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D9%87%20%D9%88SPC" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/roof-insulation-1_result.webp" alt="تنفيذ عزل أسطح مائي وحراري مضمون بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تنفيذ عزل أسطح مائي وحراري مضمون</h3>
+              <p class="service-card__desc">حماية أسطح الفلل والمباني من تسربات المياه والحرارة العالية بمواد عزل معتمدة وتنفيذ محكم يطيل عمر المبنى.</p>
+              <div class="service-card__actions">
+                <a href="/roof-insulation/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%B9%D8%B2%D9%84%20%D8%A3%D8%B3%D8%B7%D8%AD" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/Gypsum-Partitions(7)_result_result.webp" alt="تركيب جبس بورد سقف وجدران وقواطع بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب جبس بورد سقف وجدران وقواطع بأي شكل</h3>
+              <p class="service-card__desc">تصميم وتنفيذ أسقف الجبس بورد الحديثة والإنارة المخفية والقواطع الجبسية والجدارية حسب الطلب بأي شكل هندسي.</p>
+              <div class="service-card__actions">
+                <a href="/gypsum-board/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%AA%D8%B1%D9%83%D9%8A%D8%A8%20%D8%AC%D8%A8%D8%B3%20%D8%A8%D9%88%D8%B1%D8%AF" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/marble-alternative-installation.jpeg" alt="تركيب ألواح بديل رخام للمجالس والمداخل بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب ألواح بديل رخام</h3>
+              <p class="service-card__desc">تركيب ألواح بديل الرخام الفاخرة للمداخل والمجالس وخلفيات التلفزيون بقص ليزر دقيق وفواصل متناسقة.</p>
+              <div class="service-card__actions">
+                <a href="/marble-alternative/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B1%D8%AE%D8%A7%D9%85" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/wood-alternative-7_result.webp" alt="تركيب ألواح بديل خشب للديكورات بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب ألواح بديل خشب</h3>
+              <p class="service-card__desc">إضافة لمسة دافئة وأنيقة للجدران والمداخل والممرات بألواح بديل الخشب المقاومة للرطوبة والتآكل.</p>
+              <div class="service-card__actions">
+                <a href="/wood-alternative/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%A8%D8%AF%D9%8A%D9%84%20%D8%AE%D8%B4%D8%A8" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="service-card">
+            <div class="service-card__media">
+              <img src="/images/chipboard-installation (1).jpeg" alt="تركيب بديل شيبورد شاشات ومجالس وغرف نوم بالرياض" width="400" height="300" loading="lazy" class="service-card__img" />
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">تركيب بديل شيبورد شاشات ومجالس وغرف نوم</h3>
+              <p class="service-card__desc">تفصيل وتركيب ديكورات بديل الشيبورد لخلفيات الشاشات والمجالس وغرف النوم مع الإنارة المخفية والدمج مع بديل الرخام.</p>
+              <div class="service-card__actions">
+                <a href="/chipboard-decor/" class="btn btn--navy btn--sm">تفاصيل الخدمة</a>
+                <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}%D8%A8%D8%AF%D9%8A%D9%84%20%D8%B4%D9%8A%D8%A8%D9%88%D8%B1%D8%AF" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm">واتساب</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المميزات والضمان -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">لماذا يختارنا عملاء {{CITY}}؟</span>
+          <h2 class="section-title">التزام تام بالجودة والمواعيد ونظافة المكان</h2>
+          <p class="section-subtitle">نعمل كفريق متكامل يجمع بين الخبرة الميدانية والذوق الرفيع في التنفيذ لتسليمك عملاً يليق بمنزلك.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm1 11h-5V11h3V6h2Z"/></svg>
+            </span>
+            <h3 class="feature-card__title">دقة المواعيد</h3>
+            <p class="feature-card__text">التزام كامل بجدول البدء والتسليم المتفق عليه دون أي تأخير.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5Zm-1 14-4-4 1.41-1.41L11 13.17l5.59-5.59L18 9Z"/></svg>
+            </span>
+            <h3 class="feature-card__title">نظافة الموقع</h3>
+            <p class="feature-card__text">تغطية الأرضيات والأثاث قبل البدء وتنظيف الموقع تماماً بعد الانتهاء.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="m12 17.27 6.18 3.73-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            </span>
+            <h3 class="feature-card__title">إتقان العمل</h3>
+            <p class="feature-card__text">فنيون مختصون لكل بند لضمان تشطيب نظيف خالٍ من العيوب والفواصل.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3Zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5Z"/></svg>
+            </span>
+            <h3 class="feature-card__title">مصداقية في التعامل</h3>
+            <p class="feature-card__text">وضوح تام في المواصفات والخامات والاتفاق المالي قبل بدء أي خطوة.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+            </span>
+            <h3 class="feature-card__title">سرعة في الإنجاز</h3>
+            <p class="feature-card__text">فريق منظم ينفذ المشاريع السكنية والتجارية بسرعة مدروسة وجودة عالية.</p>
+          </div>
+
+          <div class="feature-card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+            </span>
+            <h3 class="feature-card__title">أسعار مناسبة ومخفضة</h3>
+            <p class="feature-card__text">عروض أسعار منافسة تناسب جميع الميزانيات مع معاينة مجانية في الموقع.</p>
+          </div>
+        </div>
+
+        <div class="warranty-banner">
+          <div>
+            <h3 class="warranty-banner__title">الضمان المعتمد على التنفيذ</h3>
+            <p class="warranty-banner__text">{{WARRANTY}}</p>
+          </div>
+          <a href="tel:{{PHONE}}" class="btn btn--gold">احجز معاينتك المجانية الآن</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم تغطية أحياء شمال الرياض والرياض -->
+    <section class="section section--navy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">تغطية ميدانية سريعة في {{CITY}}</span>
+          <h2 class="section-title">نخدم أحياء {{FOCUS_AREA}} الراقية وكافة أحياء {{CITY}}</h2>
+          <p class="section-subtitle">فرقنا متواجدة يومياً لمعاينة وتنفيذ مشاريع الفلل والشقق والمجالس في أبرز أحياء شمال الرياض:</p>
+        </div>
+
+        <div class="districts-wrap">
+          <span class="district-pill">حي الملقا</span>
+          <span class="district-pill">حي الياسمين</span>
+          <span class="district-pill">حي النرجس</span>
+          <span class="district-pill">حي العارض</span>
+          <span class="district-pill">حي حطين</span>
+          <span class="district-pill">حي الصحافة</span>
+          <span class="district-pill">حي القيروان</span>
+          <span class="district-pill">حي العقيق</span>
+          <span class="district-pill">حي النخيل</span>
+          <span class="district-pill">حي الربيع</span>
+          <span class="district-pill">حي الغدير</span>
+          <span class="district-pill">حي المروج</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">أسئلة متكررة</span>
+          <h2 class="section-title">إجابات سريعة حول خدماتنا في {{CITY}}</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>هل تقدمون معاينة مجانية قبل تحديد السعر؟</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              نعم، نقدم معاينة مجانية للموقع في شمال الرياض وكافة أحياء الرياض لرفع المقاسات وتحديد نوع العمل والمواد المناسبة وتقديم تسعيرة واضحة ومناسبة.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>كيف تحافظون على الأثاث والأرضيات أثناء الدهان أو تركيب الديكور؟</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              نحرص قبل البدء على تغليف الأثاث وتغطية الأرضيات والأبواب والنوافذ بالنايلون والشريط اللاصق المخصص، ثم تنظيف الموقع بالكامل عند التسليم.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>هل تنفذون الديكورات حسب الطلب للمجالس وخلفيات الشاشات؟</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer">
+              بالتأكيد، ننفذ كافة التصاميم حسب الطلب للمجالس والمداخل وخلفيات الشاشات وغرف النوم باستخدام بديل الرخام وبديل الخشب وبديل الشيبورد والجبس بورد وورق الجدران.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- شريط التواصل النهائي -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta-box">
+          <h2 class="cta-box__title">جاهز لتجديد منزلك أو تشطيب مشروعك في الرياض؟</h2>
+          <p class="cta-box__desc">تواصل معنا الآن للحصول على معاينة مجانية وعرض سعر مناسب مع ضمان التنفيذ الاحترافي ودقة المواعيد.</p>
+          <div class="cta-box__actions">
+            <a href="tel:{{PHONE}}" class="btn btn--gold btn--lg">اتصال مباشر: <span dir="ltr">{{PHONE}}</span></a>
+            <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">مراسلة واتساب الآن</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- {{FOOTER}} -->
+  <!-- {{FLOATING_BUTTONS}} -->
+  <!-- {{TRACKING_CONFIG}} -->
+</body>
+</html>
