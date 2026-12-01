@@ -246,6 +246,7 @@ h1, h2, h3, h4, p {
   position: sticky;
   top: 0;
   z-index: 900;
+  width: 100%;
   background-color: var(--white);
   box-shadow: var(--shadow-sm);
 }
@@ -262,14 +263,14 @@ h1, h2, h3, h4, p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   flex-wrap: wrap;
 }
 
 .top-bar__info {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin: 0;
   flex-wrap: wrap;
 }
@@ -312,41 +313,47 @@ h1, h2, h3, h4, p {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  min-height: 74px;
+  gap: 10px;
+  min-height: 78px;
+  padding-block: 6px;
 }
 
 .brand-logo {
   display: flex;
   align-items: center;
   gap: 10px;
-  flex-shrink: 0;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .brand-logo__img {
-  width: 50px;
-  height: 50px;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
   object-fit: contain;
-  border-radius: 10px;
-  background-color: var(--navy-900);
-  padding: 3px;
-  border: 1px solid var(--gold-500);
+  background: transparent;
+  border: none;
+  padding: 0;
+  border-radius: 0;
 }
 
 .brand-logo__text {
   display: flex;
   flex-direction: column;
   line-height: 1.25;
+  min-width: 0;
+  flex: 1 1 auto;
 }
 
 .brand-logo__title {
-  font-size: 1rem;
+  font-size: clamp(0.84rem, 3.6vw, 1.04rem);
   font-weight: 800;
   color: var(--navy-900);
+  overflow-wrap: break-word;
 }
 
 .brand-logo__sub {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--gold-600);
 }
@@ -427,6 +434,7 @@ h1, h2, h3, h4, p {
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-shrink: 0;
 }
 
 .header-call-btn {
@@ -439,6 +447,7 @@ h1, h2, h3, h4, p {
   justify-content: center;
   width: 44px;
   height: 44px;
+  flex-shrink: 0;
   border-radius: 10px;
   border: 1px solid var(--border-light);
   background-color: var(--ivory-100);
@@ -1405,6 +1414,13 @@ h1, h2, h3, h4, p {
 }
 
 @media (min-width: 768px) {
+  .main-nav__inner {
+    gap: 16px;
+  }
+  .brand-logo__img {
+    width: 74px;
+    height: 74px;
+  }
   .footer-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1420,6 +1436,9 @@ h1, h2, h3, h4, p {
   }
   .mobile-menu-toggle {
     display: none;
+  }
+  .brand-logo {
+    flex: 0 0 auto;
   }
   .hero-grid {
     grid-template-columns: 1.25fr 0.85fr;
