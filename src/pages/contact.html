@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا واحجز معاينة مجانية بالرياض | {{SHORT_NAME}}</title>
+  <meta name="description" content="تواصل مع {{BUSINESS_NAME}} على الرقم {{PHONE}} أو عبر الواتساب لحجز معاينة مجانية في شمال الرياض وجميع أحياء الرياض." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="{{CANONICAL_URL}}" />
+
+  <link rel="icon" type="image/webp" href="/images/{{LOGO_URL}}" />
+  <link rel="apple-touch-icon" href="/images/{{LOGO_URL}}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="{{BUSINESS_NAME}}" />
+  <meta property="og:title" content="اتصل بنا واحجز معاينة مجانية | {{SHORT_NAME}}" />
+  <meta property="og:description" content="اتصال مباشر وواتساب ونموذج طلب خدمة سريع في الرياض مع معاينة مجانية." />
+  <meta property="og:url" content="{{CANONICAL_URL}}" />
+  <meta property="og:image" content="{{OG_IMAGE_URL}}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="اتصل بنا - {{SHORT_NAME}}" />
+  <meta name="twitter:image" content="{{OG_IMAGE_URL}}" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- {{GOOGLE_ADS_HEAD}} -->
+</head>
+<body>
+  <!-- {{HEADER}} -->
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="مسار التنقل">
+          <a href="/">الرئيسية</a>
+          <span>/</span>
+          <span>اتصل بنا</span>
+        </nav>
+        <h1 class="page-hero__title">اتصل بنا — معاينة مجانية وتسعيرة فورية في الرياض</h1>
+        <p class="page-hero__desc">
+          فريقنا جاهز لاستقبال اتصالاتكم واستفساراتكم طوال الأسبوع لتنفيذ الدهانات والديكورات والترميم في {{FOCUS_AREA}} وكافة أحياء {{CITY}}.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- بطاقات التواصل السريع -->
+        <div class="contact-cards">
+          <div class="contact-info-card">
+            <h3>الاتصال الهاتفي المباشر</h3>
+            <p>للتنسيق السريع وحجز موعد المعاينة المجانية في الموقع:</p>
+            <a href="tel:{{PHONE}}" class="btn btn--gold btn--full">
+              اتصال مباشر: <span dir="ltr">{{PHONE}}</span>
+            </a>
+          </div>
+
+          <div class="contact-info-card">
+            <h3>التواصل عبر الواتساب</h3>
+            <p>أرسل لنا صور المساحة أو استفسارك لتحصل على رد سريع وتسعيرة مبدئية:</p>
+            <a href="https://wa.me/{{WHATSAPP_NUMBER}}?text={{WHATSAPP_MESSAGE_ENCODED}}" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--full">
+              مراسلة واتساب فورية
+            </a>
+          </div>
+
+          <div class="contact-info-card">
+            <h3>نطاق الخدمة والضمان</h3>
+            <p><strong>المعاينة:</strong> {{FREE_INSPECTION_TEXT}}.</p>
+            <p><strong>الأحياء المخدومة:</strong> تركيز خاص على أحياء {{FOCUS_AREA}} (الملقا، الياسمين، النرجس، العارض، حطين، الصحافة، القيروان، العقيق، النخيل، الربيع) وكافة أحياء {{CITY}}.</p>
+            <p style="margin-bottom:0;"><strong>الضمان:</strong> {{WARRANTY}}</p>
+          </div>
+        </div>
+
+        <!-- نموذج طلب الخدمة السريع عبر الواتساب -->
+        <div class="content-box">
+          <span class="section-badge">طلب خدمة سريع</span>
+          <h2 class="section-title" style="font-size:1.45rem;">أرسل تفاصيل طلبك مباشرة إلى الواتساب</h2>
+          <p class="section-subtitle" style="margin-bottom:18px;">املأ الحقول التالية وسيفتح معك الواتساب بالرسالة جاهزة للإرسال.</p>
+
+          <form class="wa-form" data-whatsapp-form="true" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">الاسم الكامل</label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="اكتب اسمك" required />
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-phone">رقم الجوال</label>
+                <input type="tel" id="contact-phone" name="phone" class="form-control" dir="ltr" placeholder="05XXXXXXXX" required />
+                <span class="form-error"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-service">الخدمة المطلوبة</label>
+                <select id="contact-service" name="service" class="form-control" required>
+                  <option value="">اختر الخدمة...</option>
+                  <option value="تنفيذ دهانات داخلية بأنواعها مع معجون وتأسيس">دهانات داخلية مع معجون وتأسيس</option>
+                  <option value="تنفيذ بوية واجهات خارجية بأنواعها بروفايل وعسيب ورشة أمريكية وجرانيت">بوية واجهات خارجية (بروفايل/عسيب/رشة)</option>
+                  <option value="رش وتجديد بوية أبواب خشب وحديد">رش وتجديد أبواب خشب وحديد</option>
+                  <option value="ترميم وتشطيب شقق ومباني وتسليم مفتاح فريق خبير">ترميم وتشطيب شقق ومباني</option>
+                  <option value="تركيب ورق جدران لفات ومناظر ولنن فندقي تركيب بدون فواصل">تركيب ورق جدران ولنن فندقي</option>
+                  <option value="تركيب باركيه خشبي وهرمي وضد الماء spc بسعر مناسب">تركيب باركيه خشبي وهرمي وSPC</option>
+                  <option value="تنفيذ عزل أسطح مائي وحراري مضمون">تنفيذ عزل أسطح مائي وحراري</option>
+                  <option value="تركيب جبس بورد سقف وجدران وقواطع بأي شكل">تركيب جبس بورد سقف وقواطع</option>
+                  <option value="تركيب ألواح بديل رخام">تركيب ألواح بديل رخام</option>
+                  <option value="تركيب ألواح بديل خشب">تركيب ألواح بديل خشب</option>
+                  <option value="تركيب بديل شيبورد شاشات ومجالس وغرف نوم">تركيب بديل شيبورد شاشات ومجالس</option>
+                </select>
+                <span class="form-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-district">الحي في الرياض</label>
+                <input type="text" id="contact-district" name="district" class="form-control" placeholder="مثال: الملقا / الياسمين / النرجس" />
+                <span class="form-error"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contact-notes">تفاصيل العمل المطلوب</label>
+              <textarea id="contact-notes" name="notes" rows="3" class="form-control" placeholder="اكتب المساحة التقريبية أو نوع الديكور أو الموعد المناسب للمعاينة..."></textarea>
+            </div>
+
+            <div class="form-status" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn--whatsapp btn--lg btn--full">
+              إرسال الطلب عبر الواتساب الآن
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- {{FOOTER}} -->
+  <!-- {{FLOATING_BUTTONS}} -->
+  <!-- {{TRACKING_CONFIG}} -->
+</body>
+</html>
